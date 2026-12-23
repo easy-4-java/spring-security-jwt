@@ -52,8 +52,8 @@
         <mockito.version>5.18.0</mockito.version>
             <lombok.version>1.18.46</lombok.version>
             <slf4j.version>2.0.18</slf4j.version>
-            <spring-framework.version>5.3.39</spring-framework.version>
-            <spring-security.version>5.8.14</spring-security.version>
+            <spring-framework.version>7.0.9</spring-framework.version>
+            <spring-security.version>6.2.8</spring-security.version>
             <!-- Maven Plugin versions -->
             <maven-central-publishing-plugin.version>0.11.0</maven-central-publishing-plugin.version>
             <maven-compiler-plugin.version>3.15.0</maven-compiler-plugin.version>
